@@ -1,0 +1,26 @@
+{
+    "server_configuration": {
+      "hostname": "127.0.0.1",
+      "port": 1234
+    },
+  
+    "ssl_configuration": {
+      "ssl_certificate": "/path/to/server.crt",
+      "ssl_private_key": "/path/to/server.key",
+      "dh_key": "/path/to/dh.pem",
+      "ssl_password": "your_ssl_password"
+    },
+  
+    "database_configuration": {
+      "hostname": "localhost",
+      "port": 5432,
+      "username": "db_user",
+      "password": "db_password",
+      "database_name": "my_database"
+    },
+  
+    "database_pool_configuration": {
+      "maximum_connections": 10
+    }
+  }
+  
